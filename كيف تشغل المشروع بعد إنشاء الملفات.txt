@@ -1,0 +1,6 @@
+
+1. ضع ملف البيانات WA_Fn-UseC_-Telco-Customer-Churn.csv (الذي حملته من Kaggle) في نفس المجلد.
+2. افتح الـ Terminal (أو CMD) في هذا المجلد ونفذ:
+(pip install -r requirements.txt
+python train_model.py
+streamlit run app.py)
